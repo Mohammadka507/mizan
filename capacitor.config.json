@@ -1,0 +1,11 @@
+{
+  "appId": "com.mizan.app",
+  "appName": "Mizan",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
